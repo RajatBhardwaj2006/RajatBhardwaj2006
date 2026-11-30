@@ -45,7 +45,8 @@ Featured from my GitHub pins.
 </p>
 
 <p>
-  <a href="https://github.com/RajatBhardwaj2006/AI-GYM-Trainer"><picture><source media="(max-width: 600px)" srcset="assets/generated/project-9-mobile.svg?v=1796011421721"><img src="assets/generated/project-9.svg?v=1796011421721" width="100%" alt="AI-GYM-Trainer: Real-time computer vision fitness assistant that tracks workout repetitions, analyzes body pose landmarks, and provides instant posture feedback."></picture></a>
+  <a href="https://github.com/RajatBhardwaj2006/AI-GYM-Trainer"><picture><source media="(max-width: 600px)" srcset="assets/generated/project-9-mobile.svg?v=1796011421721"><img src="assets/generated/project-9.svg?v=1796011421721" width="49%" alt="AI-GYM-Trainer: Real-time computer vision fitness assistant that tracks workout repetitions, analyzes body pose landmarks, and provides instant posture feedback."></picture></a>
+  <a href="https://github.com/RajatBhardwaj2006/DataProcessor"><picture><source media="(max-width: 600px)" srcset="assets/generated/project-10-mobile.svg?v=1796011421721"><img src="assets/generated/project-10.svg?v=1796011421721" width="49%" alt="DataProcessor: An automated Python library that transforms raw datasets into ML-ready training and testing data with a single function call."></picture></a>
 </p>
 
 <details>
@@ -60,6 +61,7 @@ Featured from my GitHub pins.
 - [AI-Resume-ATS](https://github.com/RajatBhardwaj2006/AI-Resume-ATS): AI-powered Resume and ATS evaluator to score applicant resumes, match skills against job requirements, and optimize ATS keyword ranking.
 - [Neural-Style-Transfer--NST-](https://github.com/RajatBhardwaj2006/Neural-Style-Transfer--NST-): Deep learning pipeline implementing Neural Style Transfer with Convolutional Neural Networks to blend artistic styles with content images.
 - [AI-GYM-Trainer](https://github.com/RajatBhardwaj2006/AI-GYM-Trainer): Real-time computer vision fitness assistant that tracks workout repetitions, analyzes body pose landmarks, and provides instant posture feedback.
+- [DataProcessor](https://github.com/RajatBhardwaj2006/DataProcessor): An automated Python library that transforms raw datasets into ML-ready training and testing data with a single function call.
 
 </details>
 
@@ -274,7 +276,7 @@ Featured from my GitHub pins.
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/generated/languages-mobile.svg?v=1796011421721">
-    <img src="assets/generated/languages.svg?v=1796011421721" width="49%" alt="Primary language by public repository count, excluding forks: Python 26.3%, C++ 15.8%, Jupyter Notebook 15.8%, Java 10.5%, JavaScript 10.5%. These describe repositories, not proficiency.">
+    <img src="assets/generated/languages.svg?v=1796011421721" width="49%" alt="Primary language by public repository count, excluding forks: Python 30.0%, C++ 15.0%, Jupyter Notebook 15.0%, Java 10.0%, JavaScript 10.0%. These describe repositories, not proficiency.">
   </picture>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/generated/commits-mobile.svg?v=1796011421721">
@@ -289,15 +291,15 @@ Each owned public repository counts once, using its primary language reported by
 
 | Language | Repositories | Share |
 | :--- | ---: | ---: |
-| Python | 5 | 26.3% |
-| C++ | 3 | 15.8% |
-| Jupyter Notebook | 3 | 15.8% |
-| Java | 2 | 10.5% |
-| JavaScript | 2 | 10.5% |
-| C | 1 | 5.3% |
-| Go | 1 | 5.3% |
-| HTML | 1 | 5.3% |
-| TypeScript | 1 | 5.3% |
+| Python | 6 | 30.0% |
+| C++ | 3 | 15.0% |
+| Jupyter Notebook | 3 | 15.0% |
+| Java | 2 | 10.0% |
+| JavaScript | 2 | 10.0% |
+| C | 1 | 5.0% |
+| Go | 1 | 5.0% |
+| HTML | 1 | 5.0% |
+| TypeScript | 1 | 5.0% |
 
 </details>
 
@@ -315,9 +317,9 @@ Each owned public repository counts once, using its primary language reported by
 
 1,644 contributions across 254 active days in the 365-day calendar window (01 Dec 2025 to 30 Nov 2026). Longest streak within this window: 224 days. Best day: 55 contributions.
 
+- [DataProcessor](https://github.com/RajatBhardwaj2006/DataProcessor) · pushed 30 Nov 2026
 - [Artificial-Intelligence-and-Machine-Learning](https://github.com/RajatBhardwaj2006/Artificial-Intelligence-and-Machine-Learning) · pushed 27 Nov 2026 - *"Fix formatting in README.md"*
 - [VisionInspect-Industrial-Defect-Detection-](https://github.com/RajatBhardwaj2006/VisionInspect-Industrial-Defect-Detection-) · pushed 26 Nov 2026 - *"Merge pull request #1 from RajatBhardwaj2006/feature/contributor-documentation-testing"*
-- [Quick-Attendance](https://github.com/RajatBhardwaj2006/Quick-Attendance) · pushed 14 Nov 2026 - *"Enhance README with architecture diagram, feature breakdown, and badges"*
 
 Daily counts follow GitHub's contribution calendar visibility and counting rules. Private repository names and content are never requested or published.
 

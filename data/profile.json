@@ -392,6 +392,26 @@
       "fork": false,
       "private": false,
       "featuredOnly": true
+    },
+    {
+      "name": "DataProcessor",
+      "full_name": "RajatBhardwaj2006/DataProcessor",
+      "html_url": "https://github.com/RajatBhardwaj2006/DataProcessor",
+      "description": "An automated Python library that transforms raw datasets into ML-ready training and testing data with a single function call.",
+      "language": "Python",
+      "topics": [
+        "machine-learning",
+        "data-preprocessing",
+        "automl",
+        "feature-engineering",
+        "data-cleaning"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-30T06:10:00Z",
+      "archived": false,
+      "fork": false,
+      "private": false
     }
   ],
   "pinned": [

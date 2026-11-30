@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="340" viewBox="0 0 340 340" role="img" aria-labelledby="title desc">
+<title id="title">DataProcessor</title><desc id="desc">An automated Python library that transforms raw datasets into ML-ready training and testing data with a single function call.. Python. 0 stars. Last pushed 30 Nov 2026.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-kerning:normal} .still{display:none}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes sweep{from{stroke-dashoffset:0}to{stroke-dashoffset:-180}}
+@keyframes breathe{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes spin-rev{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}
+@keyframes tumble{0%{transform:rotate(0deg) scale(1,1)}25%{transform:rotate(90deg) scale(0.32,1)}50%{transform:rotate(180deg) scale(-1,0.5)}75%{transform:rotate(270deg) scale(0.32,-1)}100%{transform:rotate(360deg) scale(1,1)}}
+@keyframes scan-vert{0%,100%{transform:translateY(-42px);opacity:.35}50%{transform:translateY(42px);opacity:1}}
+@keyframes radar{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.float{animation:drift 9s ease-in-out infinite}.flow{animation:sweep 14s linear infinite}.pulse{animation:breathe 6s ease-in-out infinite}
+.spin{transform-origin:480px 175px;animation:spin 18s linear infinite}
+.spin-rev{transform-origin:480px 175px;animation:spin-rev 14s linear infinite}
+.tumble{transform-origin:480px 175px;animation:tumble 8s ease-in-out infinite}
+.scan{transform-origin:480px 175px;animation:scan-vert 3.2s ease-in-out infinite}
+.radar{transform-origin:480px 175px;animation:radar 4s linear infinite}
+@media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}.float,.flow,.pulse,.spin,.spin-rev,.tumble,.scan,.radar{animation:none}}
+</style>
+<rect width="340" height="340" rx="4" fill="#111411"/>
+<g transform="translate(20 3) scale(.65)"><g class="float" style="animation-duration:26s"><g>
+      <circle cx="480" cy="175" r="66" fill="hsl(85 65% 58% / .03)" stroke="hsl(85 65% 58% / .2)" stroke-width="1" stroke-dasharray="4 6"/>
+      <rect x="424" y="132" width="36" height="48" rx="4" fill="hsl(85 65% 58% / .06)" stroke="#c5f277" stroke-width="1.4"/>
+      <line x1="424" y1="144" x2="460" y2="144" stroke="#c5f277" stroke-width="1" opacity=".6"/>
+      <line x1="436" y1="132" x2="436" y2="180" stroke="#c5f277" stroke-width="1" stroke-dasharray="2 2" opacity=".4"/>
+      <line x1="448" y1="132" x2="448" y2="180" stroke="#c5f277" stroke-width="1" stroke-dasharray="2 2" opacity=".4"/>
+      <circle class="pulse" cx="430" cy="153" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="442" cy="153" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="454" cy="153" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="430" cy="165" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="442" cy="165" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="454" cy="165" r="2" fill="#c5f277"/>
+      <g class="spin">
+        <circle cx="480" cy="156" r="16" fill="hsl(85 65% 58% / .08)" stroke="#c5f277" stroke-width="1.5" stroke-dasharray="5 3"/>
+      </g>
+      <circle cx="480" cy="156" r="7" fill="#111411" stroke="#c5f277" stroke-width="1.8"/>
+      <circle class="pulse" cx="480" cy="156" r="3.2" fill="#c5f277"/>
+      <path d="M464 156 L472 156 M488 156 L496 156" stroke="#c5f277" stroke-width="1.8" stroke-linecap="round"/>
+      <rect x="500" y="132" width="36" height="48" rx="4" fill="hsl(85 65% 58% / .06)" stroke="#c5f277" stroke-width="1.4"/>
+      <rect x="506" y="138" width="6" height="36" rx="2" fill="hsl(85 65% 58% / .3)" stroke="#c5f277" stroke-width="1"/>
+      <rect x="515" y="138" width="6" height="36" rx="2" fill="hsl(85 65% 58% / .3)" stroke="#c5f277" stroke-width="1"/>
+      <rect x="524" y="138" width="6" height="36" rx="2" fill="#c5f277"/>
+      <path d="M430 196 H530" stroke="hsl(85 65% 58% / .3)" stroke-width="1"/>
+      <g class="scan">
+        <circle cx="480" cy="196" r="2.8" fill="#ffffff"/>
+      </g>
+      <line x1="440" y1="208" x2="472" y2="208" stroke="#c5f277" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="488" y1="208" x2="520" y2="208" stroke="#c5f277" stroke-width="1.5" stroke-linecap="round"/>
+      <polygon points="480,205 484,208 480,211" fill="#c5f277"/>
+      <rect x="438" y="228" width="84" height="15" rx="3" fill="hsl(85 65% 58% / .12)" stroke="#c5f277" stroke-width="1"/>
+      <circle class="pulse" cx="448" cy="235.5" r="2.5" fill="#c5f277"/>
+      <text x="456" y="239" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="7.5" font-weight="700" fill="#c5f277">ETL · ML-READY</text>
+    </g></g></g>
+<text x="20" y="36" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#c5f277">Python</text>
+<text x="20" y="158" font-size="27" fill="#f3f6ef">DataProcessor</text>
+<path d="M20 278H320" stroke="#30382f"/><text x="20" y="312" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" fill="#a4afa1">0 stars</text>
+<text x="320" y="312" text-anchor="end" font-size="16" fill="#c5f277">Explore ↗</text>
+</svg>

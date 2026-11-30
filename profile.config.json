@@ -1,6 +1,6 @@
 {
   "username": "RajatBhardwaj2006",
-  "featuredCount": 9,
+  "featuredCount": 10,
   "accent": "#c5f277",
   "featuredProjects": [
     "Artificial-Intelligence-and-Machine-Learning",
@@ -11,7 +11,8 @@
     "NeuralView",
     "AI-Resume-ATS",
     "Neural-Style-Transfer--NST-",
-    "AI-GYM-Trainer"
+    "AI-GYM-Trainer",
+    "DataProcessor"
   ],
   "contact": {
     "email": "rajatb1008@gmail.com",

@@ -435,6 +435,42 @@ function projectArt(index, repo) {
     </g>`;
   }
 
+  if (index === 9) {
+    return `<g>
+      <circle cx="480" cy="175" r="66" fill="hsl(85 65% 58% / .03)" stroke="hsl(85 65% 58% / .2)" stroke-width="1" stroke-dasharray="4 6"/>
+      <rect x="424" y="132" width="36" height="48" rx="4" fill="hsl(85 65% 58% / .06)" stroke="${C.accent}" stroke-width="1.4"/>
+      <line x1="424" y1="144" x2="460" y2="144" stroke="${C.accent}" stroke-width="1" opacity=".6"/>
+      <line x1="436" y1="132" x2="436" y2="180" stroke="${C.accent}" stroke-width="1" stroke-dasharray="2 2" opacity=".4"/>
+      <line x1="448" y1="132" x2="448" y2="180" stroke="${C.accent}" stroke-width="1" stroke-dasharray="2 2" opacity=".4"/>
+      <circle class="pulse" cx="430" cy="153" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="442" cy="153" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="454" cy="153" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="430" cy="165" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="442" cy="165" r="2" fill="#c5f277"/>
+      <circle class="pulse" cx="454" cy="165" r="2" fill="#c5f277"/>
+      <g class="spin">
+        <circle cx="480" cy="156" r="16" fill="hsl(85 65% 58% / .08)" stroke="${C.accent}" stroke-width="1.5" stroke-dasharray="5 3"/>
+      </g>
+      <circle cx="480" cy="156" r="7" fill="#111411" stroke="${C.accent}" stroke-width="1.8"/>
+      <circle class="pulse" cx="480" cy="156" r="3.2" fill="#c5f277"/>
+      <path d="M464 156 L472 156 M488 156 L496 156" stroke="${C.accent}" stroke-width="1.8" stroke-linecap="round"/>
+      <rect x="500" y="132" width="36" height="48" rx="4" fill="hsl(85 65% 58% / .06)" stroke="${C.accent}" stroke-width="1.4"/>
+      <rect x="506" y="138" width="6" height="36" rx="2" fill="hsl(85 65% 58% / .3)" stroke="${C.accent}" stroke-width="1"/>
+      <rect x="515" y="138" width="6" height="36" rx="2" fill="hsl(85 65% 58% / .3)" stroke="${C.accent}" stroke-width="1"/>
+      <rect x="524" y="138" width="6" height="36" rx="2" fill="${C.accent}"/>
+      <path d="M430 196 H530" stroke="hsl(85 65% 58% / .3)" stroke-width="1"/>
+      <g class="scan">
+        <circle cx="480" cy="196" r="2.8" fill="#ffffff"/>
+      </g>
+      <line x1="440" y1="208" x2="472" y2="208" stroke="${C.accent}" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="488" y1="208" x2="520" y2="208" stroke="${C.accent}" stroke-width="1.5" stroke-linecap="round"/>
+      <polygon points="480,205 484,208 480,211" fill="${C.accent}"/>
+      <rect x="438" y="228" width="84" height="15" rx="3" fill="hsl(85 65% 58% / .12)" stroke="${C.accent}" stroke-width="1"/>
+      <circle class="pulse" cx="448" cy="235.5" r="2.5" fill="#c5f277"/>
+      <text x="456" y="239" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="7.5" font-weight="700" fill="${C.accent}">ETL · ML-READY</text>
+    </g>`;
+  }
+
   return `<g>
     <circle cx="480" cy="175" r="54" fill="hsl(85 65% 58% / .04)" stroke="${C.accent}" stroke-width="1.6" stroke-dasharray="4 6"/>
     <circle cx="480" cy="175" r="24" fill="none" stroke="${C.accent}" stroke-width="1.2"/>
@@ -1103,6 +1139,20 @@ export function resolveRepositoriesAndProjects(snapshot, config) {
       description: 'Real-time computer vision fitness assistant that tracks workout repetitions, analyzes body pose landmarks, and provides instant posture feedback.',
       language: 'Python',
       topics: ['computer-vision', 'pose-estimation', 'fitness-tracker', 'opencv']
+    },
+    {
+      name: 'DataProcessor',
+      full_name: `${config.username}/DataProcessor`,
+      html_url: `https://github.com/${config.username}/DataProcessor`,
+      description: 'An automated Python library that transforms raw datasets into ML-ready training and testing data with a single function call.',
+      language: 'Python',
+      topics: ['machine-learning', 'data-preprocessing', 'automl', 'feature-engineering', 'data-cleaning'],
+      stargazers_count: 0,
+      forks_count: 0,
+      pushed_at: '2026-11-30T06:10:00Z',
+      archived: false,
+      fork: false,
+      private: false
     }
   ];
   let allRepos = snapshot.repositories.filter(r => !r.name.toLowerCase().includes('old_readme') && !r.name.toLowerCase().includes('old-readme'));
