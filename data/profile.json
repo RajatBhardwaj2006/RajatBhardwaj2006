@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-11-28T18:39:27.342Z",
+  "fetchedAt": "2026-11-30T04:03:41.721Z",
   "sources": {
     "profile": "https://api.github.com/users/RajatBhardwaj2006",
     "repositories": "https://api.github.com/users/RajatBhardwaj2006/repos",
@@ -315,7 +315,7 @@
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-11-28T13:45:59Z",
+      "pushed_at": "2026-11-28T18:39:31Z",
       "archived": false,
       "fork": false,
       "private": false
@@ -401,36 +401,8 @@
     "RajatBhardwaj2006/Smart-Medication-Management-Health-Assistant"
   ],
   "calendar": {
-    "total": 1650,
+    "total": 1644,
     "days": [
-      {
-        "date": "2025-11-23",
-        "count": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 3
-      },
-      {
-        "date": "2025-11-28",
-        "count": 3
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0
@@ -1886,6 +1858,14 @@
       {
         "date": "2026-11-28",
         "count": 2
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
       }
     ],
     "source": "GitHub GraphQL contribution calendar"
