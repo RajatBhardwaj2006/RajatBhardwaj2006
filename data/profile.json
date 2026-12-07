@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-05T20:46:47.197Z",
+  "fetchedAt": "2026-12-07T01:23:17.846Z",
   "sources": {
     "profile": "https://api.github.com/users/RajatBhardwaj2006",
     "repositories": "https://api.github.com/users/RajatBhardwaj2006/repos",
@@ -17,7 +17,7 @@
     "blog": "",
     "followers": 8,
     "following": 6,
-    "public_repos": 19,
+    "public_repos": 18,
     "created_at": "2025-11-27T15:06:35Z"
   },
   "social": [
@@ -239,33 +239,6 @@
       "private": false
     },
     {
-      "name": "LeetCode",
-      "full_name": "RajatBhardwaj2006/LeetCode",
-      "html_url": "https://github.com/RajatBhardwaj2006/LeetCode",
-      "description": "A curated collection of my LeetCode solutions in C++, organized by topic to strengthen Data Structures, Algorithms, and problem-solving skills.",
-      "language": "C++",
-      "topics": [
-        "alogrithms",
-        "array",
-        "coding",
-        "cpp",
-        "data-structures",
-        "dynamic-programming",
-        "leetcode",
-        "linked-list",
-        "problem-solving",
-        "search-algorithm",
-        "sorting-algorithms",
-        "tree"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-10-18T12:26:23Z",
-      "archived": false,
-      "fork": false,
-      "private": false
-    },
-    {
       "name": "Linux",
       "full_name": "RajatBhardwaj2006/Linux",
       "html_url": "https://github.com/RajatBhardwaj2006/Linux",
@@ -329,7 +302,7 @@
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-05T12:25:12Z",
+      "pushed_at": "2026-12-05T20:46:51Z",
       "archived": false,
       "fork": false,
       "private": false
@@ -417,36 +390,8 @@
     "RajatBhardwaj2006/Quick-Attendance"
   ],
   "calendar": {
-    "total": 1726,
+    "total": 2002,
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 1
-      },
-      {
-        "date": "2025-12-03",
-        "count": 2
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0
@@ -1901,6 +1846,14 @@
       },
       {
         "date": "2026-12-05",
+        "count": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 279
+      },
+      {
+        "date": "2026-12-07",
         "count": 0
       }
     ],
