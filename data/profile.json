@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-12T10:27:27.674Z",
+  "fetchedAt": "2026-12-13T02:11:34.762Z",
   "sources": {
     "profile": "https://api.github.com/users/RajatBhardwaj2006",
     "repositories": "https://api.github.com/users/RajatBhardwaj2006/repos",
@@ -302,7 +302,7 @@
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-11T19:57:27Z",
+      "pushed_at": "2026-12-12T10:27:31Z",
       "archived": false,
       "fork": false,
       "private": false
@@ -392,34 +392,6 @@
   "calendar": {
     "total": 2003,
     "days": [
-      {
-        "date": "2025-12-07",
-        "count": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0
@@ -1874,6 +1846,10 @@
       },
       {
         "date": "2026-12-12",
+        "count": 0
+      },
+      {
+        "date": "2026-12-13",
         "count": 0
       }
     ],
